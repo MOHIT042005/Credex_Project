@@ -1,4 +1,5 @@
 
+import Link from "next/link";
 export default function Home() {
   return (
     <main className="min-h-screen bg-slate-50">
@@ -222,12 +223,12 @@ export default function Home() {
           discover opportunities to spend smarter.
         </p>
 
-        <button
-          disabled
-          className="mt-9 bg-white text-indigo-700 px-8 py-4 rounded-xl font-bold opacity-80 cursor-not-allowed"
+        <Link
+          href="/analyzer"
+          className="inline-flex items-center justify-center rounded-lg bg-indigo-600 px-6 py-3 font-semibold text-white transition hover:bg-indigo-700"
         >
-          Workload Analyzer Coming Soon
-        </button>
+          Start Optimizing Your Costs →
+        </Link>
 
       </section>
 

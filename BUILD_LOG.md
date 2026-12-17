@@ -3,7 +3,7 @@
 
 ## Day 1 — 2026-12-16
 
-**Hours worked:** [Enter actual hours]
+**Hours worked:** 2
 
 **Shipped today:**
 - Set up the Credex project using Next.js and TypeScript.
@@ -24,3 +24,31 @@
 - Start working on the workload input form.
 - Allow users to add multiple workloads.
 - Work on form validation and saving form data so it doesn't disappear after refreshing the page.
+
+
+## Day 2 — 2026-12-17
+
+**Hours worked:** 3
+
+**Shipped today:**
+- Created the workload data types and validation schema.
+- Added the initial model catalogue for six AI provider categories.
+- Built the workload analyzer with provider and model selection.
+- Added support for multiple workload entries.
+- Added all required workload usage fields.
+- Implemented browser storage so workload data remains available after refreshing.
+- Added Zod validation for workload inputs.
+- Connected the homepage to the workload analyzer.
+
+**Learned:**
+- Worked with TypeScript interfaces and union types.
+- Used React state and effects to manage dynamic form data.
+- Learned how localStorage preserves information across browser refreshes.
+- Used Zod to validate user input.
+- Understood how Next.js App Router handles separate pages.
+
+**Stuck on:**
+- Faced a prerendering issue with random ID generation in Next.js. Resolved it by generating IDs only when new workloads are added.
+
+**Tomorrow:**
+- Travel day. No major development planned.
