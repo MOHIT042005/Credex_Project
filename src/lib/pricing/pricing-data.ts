@@ -1,0 +1,227 @@
+
+import type { ModelPricing } from "./pricing-types";
+
+export const pricingData: ModelPricing[] = [
+  {
+    modelId: "gpt-6.3-astra",
+    provider: "openai",
+
+    inputPricePerMillion: 8.00,
+    outputPricePerMillion: 40.00,
+
+    cachedInputPricePerMillion: 0.40,
+
+    batchInputPricePerMillion: 4.00,
+    batchOutputPricePerMillion: 20.00,
+
+    sourceUrl: "https://developers.openai.com/api/docs/pricing",
+    lastVerified: "2026-12-19",
+
+    notes:
+      "Standard short-context pricing. Batch API rates are 50% of standard rates. Cache-write pricing is not yet modelled.",
+  },
+
+  {
+    modelId: "gpt-6.2-sol",
+    provider: "openai",
+
+    inputPricePerMillion: 2.00,
+    outputPricePerMillion: 10.00,
+
+    cachedInputPricePerMillion: 0.10,
+
+    batchInputPricePerMillion: 1.00,
+    batchOutputPricePerMillion: 5.00,
+
+    sourceUrl: "https://developers.openai.com/api/docs/pricing",
+    lastVerified: "2026-12-19",
+
+    notes:
+      "Standard short-context pricing. Batch API rates are 50% of standard rates.",
+  },
+
+    {
+    modelId: "gpt-6.1-terra",
+    provider: "openai",
+    inputPricePerMillion: 1.00,
+    outputPricePerMillion: 5.00,
+    cachedInputPricePerMillion: 0.05,
+    cacheWrite5mPricePerMillion: 1.25,
+    cacheWrite1hPricePerMillion: 2.50,
+    batchInputPricePerMillion: 0.50,
+    batchOutputPricePerMillion: 2.50,
+    sourceUrl: "https://developers.openai.com/api/docs/pricing",
+    lastVerified: "2026-12-19",
+    notes: "Standard short-context pricing. Batch API rates are 50% of standard rates. Cache-write fields represent OpenAI's 30-minute and 12-hour retention prices respectively.",
+  },
+
+  {
+    modelId: "gpt-6-luna",
+    provider: "openai",
+
+    inputPricePerMillion: 0.10,
+    outputPricePerMillion: 0.50,
+
+    cachedInputPricePerMillion: 0.01,
+
+    batchInputPricePerMillion: 0.05,
+    batchOutputPricePerMillion: 0.25,
+
+    sourceUrl: "https://developers.openai.com/api/docs/pricing",
+    lastVerified: "2026-12-19",
+
+    notes:
+      "Standard short-context pricing. Batch API rates are 50% of standard rates.",
+  },
+    {
+    modelId: "claude-opus-5-5",
+    provider: "anthropic",
+    inputPricePerMillion: 4.00,
+    outputPricePerMillion: 20.00,
+    cachedInputPricePerMillion: 0.20,
+    cacheWrite5mPricePerMillion: 5.00,
+    cacheWrite1hPricePerMillion: 8.00,
+    batchInputPricePerMillion: 2.00,
+    batchOutputPricePerMillion: 10.00,
+    sourceUrl: "https://platform.claude.com/docs/en/about-claude/pricing",
+    lastVerified: "2026-12-19",
+    notes: "Standard pricing. Cache reads are included; cache-write costs are not modelled yet. Batch API rates are 50% of standard rates.",
+  },
+  {
+    modelId: "claude-sonnet-5-5",
+    provider: "anthropic",
+    inputPricePerMillion: 2.00,
+    outputPricePerMillion: 10.00,
+    cachedInputPricePerMillion: 0.10,
+    cacheWrite5mPricePerMillion: 2.50,
+    cacheWrite1hPricePerMillion: 4.00,
+    batchInputPricePerMillion: 1.00,
+    batchOutputPricePerMillion: 5.00,
+    sourceUrl: "https://platform.claude.com/docs/en/about-claude/pricing",
+    lastVerified: "2026-12-19",
+    notes: "Standard pricing. Cache reads are included; cache-write costs are not modelled yet. Batch API rates are 50% of standard rates.",
+  },
+  {
+    modelId: "claude-haiku-5-5",
+    provider: "anthropic",
+    inputPricePerMillion: 0.10,
+    outputPricePerMillion: 0.50,
+    cachedInputPricePerMillion: 0.01,
+    cacheWrite5mPricePerMillion: 0.125,
+    cacheWrite1hPricePerMillion: 0.20,
+    batchInputPricePerMillion: 0.05,
+    batchOutputPricePerMillion: 0.25,
+    sourceUrl: "https://platform.claude.com/docs/en/about-claude/pricing",
+    lastVerified: "2026-12-19",
+    notes: "Rates shown are for prompts up to 100,000 tokens. Higher rates apply above that threshold. Cache-write costs are not modelled yet. Batch API rates are 50% of standard rates.",
+  },
+    {
+    modelId: "gemini-3.1-pro-preview",
+    provider: "google",
+    inputPricePerMillion: 2.00,
+    outputPricePerMillion: 12.00,
+    cachedInputPricePerMillion: 0.20,
+    sourceUrl: "https://cloud.google.com/model-garden/pricing",
+    lastVerified: "2026-12-19",
+    notes: "Standard global pricing up to 200K input tokens. Higher rates apply above 200K tokens. Batch pricing is not included.",
+  },
+  {
+    modelId: "gemini-3.5-flash",
+    provider: "google",
+    inputPricePerMillion: 1.50,
+    outputPricePerMillion: 9.00,
+    cachedInputPricePerMillion: 0.15,
+    sourceUrl: "https://cloud.google.com/model-garden/pricing",
+    lastVerified: "2026-12-19",
+    notes: "Standard global pricing. Cached input is priced separately. Batch pricing is not included.",
+  },
+  {
+    modelId: "gemini-3.5-flash-lite",
+    provider: "google",
+    inputPricePerMillion: 0.30,
+    outputPricePerMillion: 2.50,
+    cachedInputPricePerMillion: 0.03,
+    sourceUrl: "https://cloud.google.com/model-garden/pricing",
+    lastVerified: "2026-12-19",
+    notes: "Standard global pricing. Cached input is priced separately. Batch pricing is not included.",
+  },
+    {
+    modelId: "mistral-large-4-0",
+    provider: "mistral",
+    inputPricePerMillion: 0.70,
+    outputPricePerMillion: 2.10,
+    cachedInputPricePerMillion: 0.07,
+    sourceUrl: "https://docs.mistral.ai/inference/pricing",
+    lastVerified: "2026-12-19",
+    notes: "Standard global API pricing. Regional inference may cost extra. Batch discounts are not included.",
+  },
+  {
+    modelId: "mistral-5-0-flash",
+    provider: "mistral",
+    inputPricePerMillion: 0.21,
+    outputPricePerMillion: 0.60,
+    cachedInputPricePerMillion: 0.025,
+    sourceUrl: "https://docs.mistral.ai/inference/pricing",
+    lastVerified: "2026-12-19",
+    notes: "Public preview pricing. Cached input is priced separately. Batch discounts are not included.",
+  },
+  {
+    modelId: "mistral-5-0-nano",
+    provider: "mistral",
+    inputPricePerMillion: 0.105,
+    outputPricePerMillion: 0.30,
+    cachedInputPricePerMillion: 0.0125,
+    sourceUrl: "https://docs.mistral.ai/inference/pricing",
+    lastVerified: "2026-12-19",
+    notes: "Public preview pricing. Cached input is priced separately. Batch discounts are not included.",
+  },
+    {
+    modelId: "deepseek-v4-pro",
+    provider: "deepseek",
+    inputPricePerMillion: 1.32,
+    outputPricePerMillion: 3.96,
+    cachedInputPricePerMillion: 0.044,
+    sourceUrl: "https://api-docs.deepseek.com/quick_start/pricing/",
+    lastVerified: "2026-12-19",
+    notes: "Peak-hour pricing. Off-peak rates are 50% lower. DeepSeek automatically caches repeated prompt prefixes. No batch discount listed.",
+  },
+  {
+    modelId: "deepseek-flash",
+    provider: "deepseek",
+    inputPricePerMillion: 0.30,
+    outputPricePerMillion: 1.20,
+    cachedInputPricePerMillion: 0.006,
+    sourceUrl: "https://api-docs.deepseek.com/quick_start/pricing/",
+    lastVerified: "2026-12-19",
+    notes: "Peak-hour pricing. Off-peak rates are 50% lower. DeepSeek automatically caches repeated prompt prefixes. No batch discount listed.",
+  },
+    {
+    modelId: "openai/gpt-oss-120b",
+    provider: "hosted",
+    inputPricePerMillion: 0.33,
+    outputPricePerMillion: 0.71,
+    cachedInputPricePerMillion: 0.17,
+    sourceUrl: "https://console.groq.com/docs/models",
+    lastVerified: "2026-12-19",
+    notes: "Groq-hosted production model. Cached input pricing is listed separately. No batch discount assumed.",
+  },
+  {
+    modelId: "openai/gpt-oss-20b",
+    provider: "hosted",
+    inputPricePerMillion: 0.17,
+    outputPricePerMillion: 0.36,
+    cachedInputPricePerMillion: 0.09,
+    sourceUrl: "https://console.groq.com/docs/models",
+    lastVerified: "2026-12-19",
+    notes: "Groq-hosted production model. Cached input pricing is listed separately. No batch discount assumed.",
+  },
+  {
+    modelId: "qwen/qwen3.8-27b",
+    provider: "hosted",
+    inputPricePerMillion: 0.80,
+    outputPricePerMillion: 4.00,
+    sourceUrl: "https://console.groq.com/docs/models",
+    lastVerified: "2026-12-19",
+    notes: "Groq-hosted preview model. No cached-input or batch discount assumed. Preview models may be discontinued at short notice.",
+  },
+];
