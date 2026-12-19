@@ -52,3 +52,57 @@
 
 **Tomorrow:**
 - Travel day. No major development planned.
+
+## Day 3 — 2026-12-18
+
+**Hours worked:** 0
+
+**Shipped today:**
+- No major development work due to travel.
+
+**Learned:**
+- No new technical work completed today.
+
+**Stuck on:**
+- No development blockers encountered.
+
+**Tomorrow:**
+- Start implementing the pricing and optimization engine.
+- Work on calculating current monthly LLM costs.
+- Add caching, batch processing, and model optimization calculations.
+
+
+## Day 4 — 2026-12-19
+
+**Hours worked:** 3
+
+**Shipped today:**
+- Created the pricing data structure for the supported AI providers.
+- Added documentation for official provider pricing sources.
+- Implemented the cost calculation engine for monthly input and output token expenses.
+- Added prompt caching and batch processing savings calculations.
+- Implemented cheaper model recommendations based on workload requirements and task suitability.
+- Added routing savings estimates and the 20% committed-capacity discount.
+- Created automated tests for cost and optimization calculations.
+- Added architecture documentation covering the application structure, design decisions, and limitations.
+- Successfully ran all automated tests and the production build.
+- Committed and pushed the changes to GitHub.
+
+**Learned:**
+- Learned how to calculate LLM API costs using input and output token pricing.
+- Understood how prompt caching and batch processing can reduce API expenses.
+- Learned to separate pricing logic from optimization logic.
+- Practised writing automated tests for cost calculations.
+- Understood the importance of documenting assumptions and limitations in an application.
+
+**Stuck on:**
+- Worked through some issues with expected values in optimization tests.
+- Had to organize the pricing and optimization calculations into separate modules.
+- Documented limitations around caching, batch processing, and routing estimates.
+
+**Tomorrow:**
+- Start building the results dashboard.
+- Display current and optimized monthly spending.
+- Calculate annual savings.
+- Show the savings breakdown for each optimization method.
+- Add workload-level cost details.
