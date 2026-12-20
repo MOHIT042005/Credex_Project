@@ -106,3 +106,36 @@
 - Calculate annual savings.
 - Show the savings breakdown for each optimization method.
 - Add workload-level cost details.
+## Day 5 — 2026-12-20
+
+**Hours worked:** 2
+
+**Shipped today:**
+- Created a separate Results Dashboard page.
+- Connected the dashboard to the existing optimization engine.
+- Implemented current monthly spend and optimized monthly spend calculations.
+- Added monthly and annual savings summaries.
+- Displayed savings from prompt caching, batch processing, model routing, and committed capacity.
+- Added a visual savings breakdown using horizontal bars.
+- Implemented savings-based recommendations for different customer spending levels.
+- Added cheaper model recommendations for individual workloads.
+- Connected the workload analyzer to the results page.
+- Added workload-wise cost and savings details.
+
+**Learned:**
+- Learned how to connect different pages and components in Next.js.
+- Practised passing data between application components.
+- Understood how to display calculated results using React.
+- Learned how to create visual charts using CSS.
+- Understood how model recommendations can help users make cost optimization decisions.
+
+**Stuck on:**
+- Had to locate the correct sections in the dashboard component while adding new features.
+- Worked on integrating model recommendations with the existing optimization engine.
+- Fixed a minor whitespace issue before preparing the Git commit.
+
+**Tomorrow:**
+- Complete the remaining MVP features.
+- Work on AI-assisted workload intake and other pending requirements.
+- Review application functionality and documentation.
+- Run final tests and prepare the final submission.

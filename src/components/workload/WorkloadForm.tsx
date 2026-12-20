@@ -2,6 +2,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
 
 import {
   providerOptions,
@@ -33,6 +34,8 @@ function createWorkload(id: string): Workload {
 }
 
 export default function WorkloadForm() {
+  const router = useRouter();
+
   const [workloads, setWorkloads] = useState<Workload[]>([
     createWorkload("workload-1"),
   ]);
@@ -82,7 +85,7 @@ export default function WorkloadForm() {
     }
   }, [workloads, isLoaded]);
 
-  function validateWorkloads() {
+function validateWorkloads() {
   const result = workloadsSchema.safeParse(workloads);
 
   if (!result.success) {
@@ -104,7 +107,10 @@ export default function WorkloadForm() {
 
   setValidationErrors([]);
   setValidationSuccess(true);
+
+  router.push("/results");
 }
+
 
   // Update an individual workload field.
   function updateWorkload<K extends keyof Workload>(
