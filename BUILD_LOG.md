@@ -139,3 +139,19 @@
 - Work on AI-assisted workload intake and other pending requirements.
 - Review application functionality and documentation.
 - Run final tests and prepare the final submission.
+## Day 6 — 2026-12-21
+
+**Hours worked:** 2
+
+**Shipped today:**
+- Added GitHub Actions CI workflow for automated validation.
+- Added AI intake response schema and validation tests.
+- Added and updated project documentation, including TESTS.md, PROMPTS.md, RETRO.md, GTM.md, UNIT_ECONOMICS.md, METRICS.md and LANDING_COPY.md.
+- Fixed ESLint issues across application components.
+- Fixed the TypeScript layout type issue that initially failed GitHub Actions.
+- Successfully passed ESLint, TypeScript type-check, automated tests and production build.
+- Pushed the final fixes to GitHub and verified that Credex CI passed.
+
+**Learned:** Learned how to configure CI/CD with GitHub Actions, resolve lint and TypeScript issues, and validate application quality before submission.
+
+**Stuck on:** The initial GitHub Actions run failed because of an unavailable `LayoutProps` type. Resolved it by using React's `ReactNode` type.
