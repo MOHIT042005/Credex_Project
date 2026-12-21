@@ -1,5 +1,6 @@
 
 import WorkloadForm from "@/components/workload/WorkloadForm";
+import Link from "next/link";
 
 export const metadata = {
   title: "Workload Analyzer",
@@ -10,12 +11,12 @@ export default function AnalyzerPage() {
   return (
     <main className="min-h-screen bg-slate-50 px-4 py-12 sm:px-6">
       <div className="mx-auto mb-8 max-w-5xl">
-        <a
+        <Link
           href="/"
           className="text-sm font-semibold text-indigo-600 hover:text-indigo-700"
         >
           ← Back to Credex
-        </a>
+        </Link>
 
         <div className="mt-6">
           <span className="text-sm font-semibold uppercase tracking-wider text-indigo-600">

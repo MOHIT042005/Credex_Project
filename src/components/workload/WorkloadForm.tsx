@@ -43,25 +43,17 @@ export default function WorkloadForm() {
   const [isLoaded, setIsLoaded] = useState(false);
 
   // Restore saved workloads after the component mounts.
-  useEffect(() => {
+ useEffect(() => {
+  const timer = window.setTimeout(() => {
     try {
       const savedWorkloads = localStorage.getItem(STORAGE_KEY);
 
       if (savedWorkloads) {
         const parsedWorkloads: unknown = JSON.parse(savedWorkloads);
+        const validation = workloadsSchema.safeParse(parsedWorkloads);
 
-        if (
-          Array.isArray(parsedWorkloads) &&
-          parsedWorkloads.length > 0 &&
-          parsedWorkloads.every(
-            (item) =>
-              item &&
-              typeof item.id === "string" &&
-              typeof item.provider === "string" &&
-              typeof item.modelId === "string"
-          )
-        ) {
-          setWorkloads(parsedWorkloads as Workload[]);
+        if (validation.success) {
+          setWorkloads(validation.data);
         }
       }
     } catch {
@@ -69,7 +61,10 @@ export default function WorkloadForm() {
     } finally {
       setIsLoaded(true);
     }
-  }, []);
+  }, 0);
+
+  return () => window.clearTimeout(timer);
+}, []);
 
   // Save workloads whenever their values change.
   useEffect(() => {
@@ -465,7 +460,7 @@ setValidationSuccess(false);
 
   {validationSuccess && (
     <div className="rounded-lg border border-green-200 bg-green-50 p-4 text-sm font-medium text-green-700">
-      All workloads are valid. You're ready for the next step!
+      All workloads are valid. You&apos;re ready for the next step!
     </div>
   )}
 </div>

@@ -192,6 +192,32 @@ describe("Caching Optimization", () => {
     expect(result.optimizedSpend).toBeCloseTo(26.025);
   });
 
+
+it("does not double-count caching and batch savings", () => {
+  const workload: Workload = {
+    ...sampleWorkload,
+    repeatedPrefixShare: 30,
+    batchEligibleShare: 50,
+  };
+
+  const result = calculateCombinedOptimization(workload);
+
+  // Batch savings should apply only to the remaining
+  // non-cached eligible request share (35%).
+  expect(result.cachingSavings).toBeCloseTo(5.7);
+  expect(result.batchSavings).toBeCloseTo(12.25);
+
+  // Full 50% batch savings would be $17.50.
+  // The combined calculation must use the reduced share.
+  expect(result.batchSavings).toBeLessThan(17.5);
+
+  // Verify that the two savings are not counted twice.
+  expect(
+    result.cachingSavings + result.batchSavings
+  ).toBeCloseTo(17.95);
+});
+
+
   it("returns zero optimization savings when no optimization is eligible", () => {
     const workload: Workload = {
       ...sampleWorkload,

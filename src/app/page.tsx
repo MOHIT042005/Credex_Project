@@ -108,7 +108,7 @@ export default function Home() {
 
             <p className="mt-3 text-slate-600 leading-relaxed">
               Discover cheaper model alternatives that
-              meet your workload's quality requirements.
+              meet your workload&apos;s quality requirements.
             </p>
           </div>
 

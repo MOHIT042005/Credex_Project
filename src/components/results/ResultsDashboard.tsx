@@ -20,6 +20,7 @@ export default function ResultsDashboard() {
   const [error, setError] = useState("");
 
   useEffect(() => {
+  const timer = window.setTimeout(() => {
     try {
       const savedWorkloads = localStorage.getItem(STORAGE_KEY);
 
@@ -49,7 +50,10 @@ export default function ResultsDashboard() {
     } finally {
       setIsLoaded(true);
     }
-  }, []);
+  }, 0);
+
+  return () => window.clearTimeout(timer);
+}, []);
 
   const totalCurrentSpend = results.reduce(
     (total, result) => total + result.currentSpend,
@@ -150,7 +154,7 @@ export default function ResultsDashboard() {
       </h2>
       <p className="mt-2 text-sm leading-6 text-slate-600">
         Your workload could save more than $1,000 per month.
-        Meterline's committed-capacity option may provide an
+        Meterline&apos;s committed-capacity option may provide an
         additional opportunity to reduce your AI infrastructure costs.
       </p>
     </>
